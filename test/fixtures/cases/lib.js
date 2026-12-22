@@ -1,0 +1,1 @@
+export const ago=(t)=>`${Date.now()-t} ms`

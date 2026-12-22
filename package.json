@@ -1,0 +1,48 @@
+{
+  "name": "why-mismatch",
+  "version": "0.1.0",
+  "description": "Finds the lines behind 'Hydration failed' in React and Next.js, before a visitor does.",
+  "type": "module",
+  "bin": {
+    "why-mismatch": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "react",
+    "hydration",
+    "nextjs",
+    "ssr",
+    "hydration-error",
+    "cli"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/why-mismatch.git"
+  },
+  "bugs": "https://github.com/waji200/why-mismatch/issues",
+  "homepage": "https://github.com/waji200/why-mismatch#readme",
+  "dependencies": {
+    "@babel/parser": "^7.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

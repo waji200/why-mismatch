@@ -1,0 +1,33 @@
+{
+  "next": "16.5.3",
+  "server": "TZ=UTC, en-US",
+  "browser": "Chromium, de-DE, Asia/Karachi",
+  "mismatch": {
+    "aa": true,
+    "card": true,
+    "clock": true,
+    "date": true,
+    "helper": true,
+    "linkin": true,
+    "locale": true,
+    "ok-compare": false,
+    "ok-effect": false,
+    "ok-handler": false,
+    "ok-id": false,
+    "ok-key": false,
+    "ok-lazy": false,
+    "ok-mounted": false,
+    "ok-suppress": false,
+    "ok-table": false,
+    "ok-unused": false,
+    "ok-zone": false,
+    "pdiv": true,
+    "random": true,
+    "state": true,
+    "store": true,
+    "top": true,
+    "tr": true,
+    "window": true,
+    "zone": true
+  }
+}

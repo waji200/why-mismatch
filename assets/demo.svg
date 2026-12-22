@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="891" height="811" viewBox="0 0 891 811" role="img" aria-label="kite-club">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#d7dce5;white-space:pre}.b{font-weight:700;fill:#fff}.d{fill:#8b93a5}.l{opacity:0;animation:i .25s ease-out forwards}@keyframes i{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}.k{animation:b 1s steps(1) 3}@keyframes b{50%{opacity:0}}.t{animation:w 1.60s steps(31) .3s both}@keyframes w{from{width:0}}@media(prefers-reduced-motion:reduce){.l,.t,.k{animation:none;opacity:1}}</style>
+<rect x=".5" y=".5" width="890" height="810" rx="12" fill="#11141b" stroke="#2a2f3a"/><path d="M.5 38.5h890" stroke="#232833"/>
+<circle cx="22" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="40" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="58" cy="20" r="5.5" fill="#3a404d"/>
+<text x="445.5" y="25" text-anchor="middle" class="d" style="font-size:12.5px">kite-club</text>
+<clipPath id="c"><rect class="t" x="40.86" y="50" width="265" height="22"/></clipPath>
+<text x="24" y="66" fill="#7ee2a8" style="fill:#7ee2a8">$</text><text x="40.86" y="66" class="b" clip-path="url(#c)" textLength="261.3">npx github:waji200/why-mismatch</text>
+<g class="l" style="animation-delay:2.25s">
+<text x="40.9" y="97" textLength="75.9" class="b">kite-club</text>
+<text x="133.6" y="97" textLength="497.4">3 files are rendered on the server and again in the browser</text>
+</g>
+<g class="l" style="animation-delay:2.30s">
+<text x="40.9" y="139" textLength="168.6" class="b" style="fill:#ff8a80">Different every time</text>
+</g>
+<g class="l" style="animation-delay:2.35s">
+<text x="40.9" y="181" textLength="8.4" style="fill:#ff8a80">●</text>
+<text x="57.7" y="181" textLength="109.6" class="b">lib/time.js:2</text>
+<text x="184.2" y="181" textLength="75.9" class="d">in &lt;Wind&gt;</text>
+</g>
+<g class="l" style="animation-delay:2.40s">
+<text x="57.7" y="202" textLength="598.5" style="fill:#82cfff">return `${Math.round((Date.now() - new Date(iso)) / 1000)} seconds ago`</text>
+</g>
+<g class="l" style="animation-delay:2.45s">
+<text x="57.7" y="223" textLength="547.9">Date.now() is a different moment on the server and in the browser</text>
+</g>
+<g class="l" style="animation-delay:2.50s">
+<text x="40.9" y="244" textLength="8.4" style="fill:#ff8a80">●</text>
+<text x="57.7" y="244" textLength="177.0" class="b">components/wind.jsx:7</text>
+<text x="251.6" y="244" textLength="75.9" class="d">in &lt;Wind&gt;</text>
+</g>
+<g class="l" style="animation-delay:2.55s">
+<text x="57.7" y="265" textLength="463.6" style="fill:#82cfff">const [id] = useState(() =&gt; Math.random().toString(36))</text>
+</g>
+<g class="l" style="animation-delay:2.60s">
+<text x="57.7" y="286" textLength="370.9">Math.random() gives another number each time</text>
+</g>
+<g class="l" style="animation-delay:2.65s">
+<text x="40.9" y="307" textLength="8.4" style="fill:#ff8a80">●</text>
+<text x="57.7" y="307" textLength="177.0" class="b">components/wind.jsx:8</text>
+<text x="251.6" y="307" textLength="75.9" class="d">in &lt;Wind&gt;</text>
+</g>
+<g class="l" style="animation-delay:2.70s">
+<text x="57.7" y="328" textLength="598.5" style="fill:#82cfff">const mobile = typeof window !== &#x27;undefined&#x27; &amp;&amp; window.innerWidth &lt; 600</text>
+</g>
+<g class="l" style="animation-delay:2.75s">
+<text x="57.7" y="349" textLength="387.8">typeof window has another answer on the server</text>
+</g>
+<g class="l" style="animation-delay:2.80s">
+<text x="57.7" y="391" textLength="25.3" style="fill:#7ee2a8">fix</text>
+<text x="91.4" y="391" textLength="615.4">Set it in useEffect, or make it on the server and pass it down as a prop.</text>
+</g>
+<g class="l" style="animation-delay:2.85s">
+<text x="57.7" y="412" textLength="25.3" style="fill:#7ee2a8">fix</text>
+<text x="91.4" y="412" textLength="775.6">Use useId() for ids. For anything else, set it in useEffect or pass it down from the server.</text>
+</g>
+<g class="l" style="animation-delay:2.90s">
+<text x="57.7" y="433" textLength="25.3" style="fill:#7ee2a8">fix</text>
+<text x="91.4" y="433" textLength="977.9">Render the same thing both times, and switch in useEffect. useSyncExternalStore has a separate value for the server.</text>
+</g>
+<g class="l" style="animation-delay:2.95s">
+<text x="40.9" y="475" textLength="345.6" class="b" style="fill:#ffd479">Different for visitors in another country</text>
+</g>
+<g class="l" style="animation-delay:3.00s">
+<text x="40.9" y="517" textLength="8.4" style="fill:#ffd479">●</text>
+<text x="57.7" y="517" textLength="185.5" class="b">components/wind.jsx:12</text>
+<text x="260.0" y="517" textLength="75.9" class="d">in &lt;Wind&gt;</text>
+</g>
+<g class="l" style="animation-delay:3.05s">
+<text x="57.7" y="538" textLength="429.9" style="fill:#82cfff">&lt;h2&gt;{new Date(report.at).toLocaleTimeString()}&lt;/h2&gt;</text>
+</g>
+<g class="l" style="animation-delay:3.10s">
+<text x="57.7" y="559" textLength="590.1">toLocaleTimeString() uses the locale and time zone of wherever it runs</text>
+</g>
+<g class="l" style="animation-delay:3.15s">
+<text x="57.7" y="601" textLength="25.3" style="fill:#7ee2a8">fix</text>
+<text x="91.4" y="601" textLength="514.2">Name the locale and the time zone, or format it in useEffect.</text>
+</g>
+<g class="l" style="animation-delay:3.20s">
+<text x="40.9" y="643" textLength="269.8" class="b" style="fill:#ff8a80">HTML that the browser rearranges</text>
+</g>
+<g class="l" style="animation-delay:3.25s">
+<text x="40.9" y="685" textLength="8.4" style="fill:#ff8a80">●</text>
+<text x="57.7" y="685" textLength="185.5" class="b">components/wind.jsx:15</text>
+</g>
+<g class="l" style="animation-delay:3.30s">
+<text x="57.7" y="706" textLength="67.4" style="fill:#82cfff">&lt;Note /&gt;</text>
+</g>
+<g class="l" style="animation-delay:3.35s">
+<text x="57.7" y="727" textLength="792.4">&lt;Note&gt; renders a &lt;div&gt;, and &lt;div&gt; can&#x27;t be inside &lt;p&gt;, so the browser ends the paragraph early</text>
+</g>
+<g class="l" style="animation-delay:3.40s">
+<text x="57.7" y="769" textLength="25.3" style="fill:#7ee2a8">fix</text>
+<text x="91.4" y="769" textLength="472.1">Use tags that may go there, for example &lt;div&gt; or &lt;span&gt;.</text>
+</g>
+</svg>
