@@ -16,7 +16,7 @@ const FIX = {
   id: 'Use useId() for ids. For anything else, set it in useEffect or pass it down from the server.',
   locale: 'Name the locale and the time zone, or format it in useEffect.',
   zone: 'The server is usually on UTC and your visitor is not. Name the time zone, or do this in useEffect.',
-  browser: 'Render the same thing both times, and switch in useEffect. useSyncExternalStore has a separate value for the server.',
+  browser: 'Render the same thing both times, and switch in useEffect or useSyncExternalStore.',
 }
 
 /** Something that gives another answer on the server than in the browser. @param {any} node @param {Module} mod @returns {{ kind: Finding['kind'], what: string, fix: string } | null} */

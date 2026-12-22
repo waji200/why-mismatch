@@ -57,7 +57,7 @@
 </g>
 <g class="l" style="animation-delay:2.90s">
 <text x="57.7" y="433" textLength="25.3" style="fill:#7ee2a8">fix</text>
-<text x="91.4" y="433" textLength="977.9">Render the same thing both times, and switch in useEffect. useSyncExternalStore has a separate value for the server.</text>
+<text x="91.4" y="433" textLength="691.3">Render the same thing both times, and switch in useEffect or useSyncExternalStore.</text>
 </g>
 <g class="l" style="animation-delay:2.95s">
 <text x="40.9" y="475" textLength="345.6" class="b" style="fill:#ffd479">Different for visitors in another country</text>
