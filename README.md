@@ -35,4 +35,6 @@ Not every mismatch is in your code. Browser extensions that change the page caus
 
 `--strict` exits with 1 when it finds something, `--only <file>` looks at one file, and `--json` is for scripts. If you want to catch them while the app runs, [why-hydration](https://www.npmjs.com/package/why-hydration) does that.
 
+Want someone to fix the hydration errors in your app? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242).
+
 MIT © Wajahat Baig
